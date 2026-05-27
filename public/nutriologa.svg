@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="70" fill="#10B981" opacity="0.85"/>
+  <path d="M 90 430 C 90 350, 150 310, 200 310 C 250 310, 310 350, 310 430 Z" fill="#10B981" opacity="0.85"/>
+  <text x="200" y="475" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#065F46">
+    Foto pendiente
+  </text>
+</svg>
